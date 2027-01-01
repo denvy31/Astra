@@ -224,3 +224,9 @@ SIL Open Font License 1.1. Textes complets dans les paquets @fontsource correspo
       of your accepting any such warranty or additional liability.
 
    END OF TERMS AND CONDITIONS
+
+## Silhouettes des constellations
+
+Illustrations de Johan Meuris, créées pour [Stellarium](https://github.com/Stellarium/stellarium) (culture du ciel « modern »), sous [Licence Art Libre 1.3](http://artlibre.org/licence/lal/en).
+
+Modifications : conversion en masques transparents au format WebP, réduction à 384 px au plus, couleur appliquée à l'affichage. Les fichiers modifiés de `figures/` restent sous Licence Art Libre 1.3 : vous pouvez les copier, les diffuser et les modifier selon ses termes.
